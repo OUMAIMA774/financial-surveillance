@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Tourist - Travel Agency HTML Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Topbar Start -->
+<div class="container-fluid bg-dark px-5 d-none d-lg-block">
+    <div class="row gx-0">
+        <!-- Informations de contact -->
+        <div class="col-lg-8 text-center text-lg-start mb-2 mb-lg-0">
+            <div class="d-inline-flex align-items-center" style="height: 45px;">
+                <small class="me-3 text-light"><i class="fa fa-map-marker-alt me-2"></i>Rabat, Maroc</small>
+                <small class="me-3 text-light"><i class="fa fa-phone-alt me-2"></i>+212 6 12 34 56 78</small>
+                <small class="text-light"><i class="fa fa-envelope-open me-2"></i>contact@financeguard.com</small>
+            </div>
+        </div>
+
+        <!-- Réseaux sociaux -->
+        <div class="col-lg-4 text-center text-lg-end">
+            <div class="d-inline-flex align-items-center" style="height: 45px;">
+                <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href="#"><i class="fab fa-linkedin-in fw-normal"></i></a>
+                <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href="#"><i class="fab fa-facebook-f fw-normal"></i></a>
+                <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href="#"><i class="fab fa-twitter fw-normal"></i></a>
+                <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle" href="#"><i class="fab fa-instagram fw-normal"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Topbar End -->
+
+    <!-- Topbar End -->
+
+
+    <!-- Navbar & Hero Start -->
+<div class="container-fluid position-relative p-0">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light px-4 px-lg-5 py-3 py-lg-0">
+        <a href="index.html" class="navbar-brand p-0">
+            <!-- Logo Leyton -->
+            <img src="img/leyton-logo.png" alt="Leyton Logo" style="height: 40px;">
+            <!-- Si tu n'as pas encore d'image logo, utilise temporairement un texte : -->
+            <!-- <h1 class="text-primary m-0">Leyton</h1> -->
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="fa fa-bars"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+    <div class="navbar-nav ms-auto py-0">
+        <a href="/" class="nav-item nav-link active">Accueil</a>
+        <a href="/about" class="nav-item nav-link">À propos</a>
+        <a href="/service" class="nav-item nav-link">Services</a>
+        <a href="/package" class="nav-item nav-link">Fonctionnalités</a>
+        <a href="/team" class="nav-item nav-link">Processus</a>
+        <a href="/contact" class="nav-item nav-link">Contact</a>
+    </div>
+    <a href="/signin" class="btn btn-primary rounded-pill py-2 px-4">SE CONNECTER</a>
+</div>
+
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="container-fluid bg-primary py-5 mb-5 hero-header">
+        <div class="container py-5">
+            <div class="row justify-content-center py-5">
+                <div class="col-lg-10 pt-lg-5 mt-lg-5 text-center">
+                   <h1 class="display-3 text-white mb-3 animated slideInDown">Surveillez Vos Données Financières en Temps Réel</h1>
+<p class="fs-4 text-white mb-4 animated slideInDown">
+    FinanceGuard détecte automatiquement les anomalies, vous alerte instantanément et vous aide à garder le contrôle sur vos actifs numériques.
+</p>
+
+                    <div class="position-relative w-75 mx-auto animated slideInDown">
+                        <!-- Tu peux ajouter un champ de recherche, un call to action, ou une vidéo ici -->
+                        <!-- Exemple de CTA -->
+                        
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Navbar & Hero End -->
+
+    <!-- Navbar & Hero End -->
+
+
+    <!-- About Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s" style="min-height: 400px;">
+                <div class="position-relative h-100">
+                    <img class="img-fluid position-absolute w-100 h-100" src="img/aboutus.jpg" alt="Surveillance financière" style="object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
+                <h6 class="section-title bg-white text-start text-primary pe-3">À propos du projet</h6>
+                <h1 class="mb-4">Bienvenue sur <span class="text-primary">FinanceGuard</span></h1>
+                <p class="mb-4">FinanceGuard est une plateforme intelligente de surveillance des données financières en temps réel. Elle permet de détecter automatiquement des anomalies comme les chutes de prix ou les comportements inhabituels sur les marchés.</p>
+                <p class="mb-4">Grâce à l’intégration de technologies telles que Kafka, Elasticsearch, FastAPI et des algorithmes d’analyse, nous assurons une surveillance fiable, un historique structuré et des alertes instantanées pour aider à la prise de décision.</p>
+                <div class="row gy-2 gx-4 mb-4">
+                    <div class="col-sm-6">
+                        <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Analyse temps réel</p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Détection d’anomalies</p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Alertes personnalisées</p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Sauvegarde historique</p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Technologies modernes</p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Accessible via API</p>
+                    </div>
+                </div>
+                <a class="btn btn-primary py-3 px-5 mt-2" href="#services">Découvrir les fonctionnalités</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- About End -->
+
+
+
+    <!-- Service Start -->
+<!-- Service Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <h6 class="section-title bg-white text-center text-primary px-3">Services</h6>
+            <h1 class="mb-5">Ce que Finance Guard vous offre</h1>
+        </div>
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="service-item rounded pt-3">
+                    <div class="p-4">
+                        <i class="fa fa-3x fa-chart-line text-primary mb-4"></i>
+                        <h5>Surveillance en Temps Réel</h5>
+                        <p>Analyse continue des flux financiers pour détecter tout comportement anormal.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="service-item rounded pt-3">
+                    <div class="p-4">
+                        <i class="fa fa-3x fa-bell text-primary mb-4"></i>
+                        <h5>Détection d’Anomalies</h5>
+                        <p>Repérage automatique des variations inhabituelles sur les marchés financiers.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="service-item rounded pt-3">
+                    <div class="p-4">
+                        <i class="fa fa-3x fa-database text-primary mb-4"></i>
+                        <h5>Archivage Historique</h5>
+                        <p>Conservation sécurisée des anomalies pour analyse et reporting périodique.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.7s">
+                <div class="service-item rounded pt-3">
+                    <div class="p-4">
+                        <i class="fa fa-3x fa-file-alt text-primary mb-4"></i>
+                        <h5>Rapports Automatisés</h5>
+                        <p>Génération de rapports réguliers pour suivre l’évolution du marché et les alertes détectées.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="service-item rounded pt-3">
+                    <div class="p-4">
+                        <i class="fa fa-3x fa-bolt text-primary mb-4"></i>
+                        <h5>Alertes Instantanées</h5>
+                        <p>Envoi d’alertes via Email, SMS ou Telegram dès qu’une anomalie est détectée.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="service-item rounded pt-3">
+                    <div class="p-4">
+                        <i class="fa fa-3x fa-lock text-primary mb-4"></i>
+                        <h5>Sécurité des Données</h5>
+                        <p>Stockage chiffré et sécurisé des données sensibles et des utilisateurs.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="service-item rounded pt-3">
+                    <div class="p-4">
+                        <i class="fa fa-3x fa-sliders-h text-primary mb-4"></i>
+                        <h5>Interface Personnalisable</h5>
+                        <p>Dashboard interactif pour visualiser les données financières et anomalies.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.7s">
+                <div class="service-item rounded pt-3">
+                    <div class="p-4">
+                        <i class="fa fa-3x fa-plug text-primary mb-4"></i>
+                        <h5>Intégration Facile</h5>
+                        <p>Connectez facilement votre flux de données via API ou Kafka pour un monitoring fluide.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- Service End -->
+
+    <!-- Service End -->
+
+
+<!-- Services Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <h6 class="section-title bg-white text-center text-primary px-3">Nos Fonctionnalités</h6>
+            <h1 class="mb-5">Solutions de Surveillance Financière</h1>
+        </div>
+        <div class="row g-4 justify-content-center">
+            <!-- Service 1 -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="package-item">
+                    <div class="overflow-hidden">
+                        <img class="img-fluid" src="img/service-innovation.jpg" alt="Analyse en temps réel">
+                    </div>
+                    <div class="text-center p-4">
+                        <h3 class="mb-0">Analyse en Temps Réel</h3>
+                        <div class="mb-3">
+                            <small class="fa fa-chart-line text-primary me-2"></small>Streaming Kafka
+                        </div>
+                        <p>Surveillance continue des flux de données boursières et cryptomonnaies avec traitement instantané.</p>
+                        <div class="d-flex justify-content-center mb-2">
+                            <a href="#realtime" class="btn btn-sm btn-primary px-3">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Service 2 -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="package-item">
+                    <div class="overflow-hidden">
+                        <img class="img-fluid" src="img/service-financement.jpg" alt="Détection des anomalies">
+                    </div>
+                    <div class="text-center p-4">
+                        <h3 class="mb-0">Alertes d’Anomalies</h3>
+                        <div class="mb-3">
+                            <small class="fa fa-bell text-primary me-2"></small>Détection & Notification
+                        </div>
+                        <p>Identification automatique des chutes soudaines et alertes envoyées par e-mail, Telegram ou Slack.</p>
+                        <div class="d-flex justify-content-center mb-2">
+                            <a href="#alerts" class="btn btn-sm btn-primary px-3">Découvrir</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Service 3 -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="package-item">
+                    <div class="overflow-hidden">
+                        <img class="img-fluid" src="img/service-it.jpg" alt="Stockage Historique">
+                    </div>
+                    <div class="text-center p-4">
+                        <h3 class="mb-0">Stockage & Reporting</h3>
+                        <div class="mb-3">
+                            <small class="fa fa-database text-primary me-2"></small>Elasticsearch & Rapports
+                        </div>
+                        <p>Historique des anomalies, tableaux de bord FastAPI, export de rapports et analyse périodique via Celery.</p>
+                        <div class="d-flex justify-content-center mb-2">
+                            <a href="#reporting" class="btn btn-sm btn-primary px-3">Voir les rapports</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Services End -->
+
+<!-- Process Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="text-center pb-4 wow fadeInUp" data-wow-delay="0.1s">
+            <h6 class="section-title bg-white text-center text-primary px-3">Notre Processus</h6>
+<h1 class="mb-5">3 étapes simples pour surveiller et sécuriser vos données financières</h1>
+
+        </div>
+        <div class="row gy-5 gx-4 justify-content-center">
+            <!-- Étape 1 -->
+            <div class="col-lg-4 col-sm-6 text-center pt-4 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="position-relative border border-primary pt-5 pb-4 px-4">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-primary rounded-circle position-absolute top-0 start-50 translate-middle shadow" style="width: 100px; height: 100px;">
+                        <i class="fa fa-comments fa-3x text-white"></i>
+                    </div>
+                    <h5 class="mt-4">1. Collecte des Données</h5>
+<div class="d-inline-flex align-items-center justify-content-center bg-primary rounded-circle position-absolute top-0 start-50 translate-middle shadow" style="width: 100px; height: 100px;">
+    <i class="fa fa-database fa-3x text-white"></i>
+</div>
+<p class="mb-0">Ingestion en temps réel des flux financiers via Kafka pour garantir une donnée fiable et actualisée.</p>
+
+                </div>
+            </div>
+            <!-- Étape 2 -->
+            <div class="col-lg-4 col-sm-6 text-center pt-4 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="position-relative border border-primary pt-5 pb-4 px-4">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-primary rounded-circle position-absolute top-0 start-50 translate-middle shadow" style="width: 100px; height: 100px;">
+                        <i class="fa fa-lightbulb fa-3x text-white"></i>
+                    </div>
+                    <h5 class="mt-4">2. Analyse & Détection</h5>
+<div class="d-inline-flex align-items-center justify-content-center bg-primary rounded-circle position-absolute top-0 start-50 translate-middle shadow" style="width: 100px; height: 100px;">
+    <i class="fa fa-chart-line fa-3x text-white"></i>
+</div>
+<p class="mb-0">Application d’algorithmes intelligents pour identifier les variations soudaines et anomalies sur vos données.</p>
+
+                </div>
+            </div>
+            <!-- Étape 3 -->
+            <div class="col-lg-4 col-sm-6 text-center pt-4 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="position-relative border border-primary pt-5 pb-4 px-4">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-primary rounded-circle position-absolute top-0 start-50 translate-middle shadow" style="width: 100px; height: 100px;">
+                        <i class="fa fa-handshake fa-3x text-white"></i>
+                    </div>
+                   <h5 class="mt-4">3. Alertes & Reporting</h5>
+<div class="d-inline-flex align-items-center justify-content-center bg-primary rounded-circle position-absolute top-0 start-50 translate-middle shadow" style="width: 100px; height: 100px;">
+    <i class="fa fa-bell fa-3x text-white"></i>
+</div>
+<p class="mb-0">Envoi d’alertes instantanées via email, Telegram ou Slack et génération de rapports périodiques pour suivi.</p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Process End --> 
+
+<!-- Contactez-Nous / Prise de Rendez-vous Start -->
+<div class="container-xxl py-5 wow fadeInUp" data-wow-delay="0.1s">
+    <div class="container">
+        <div class="booking p-5" style="background-color: #0d6efd; border-radius: 15px;">
+            <div class="row g-5 align-items-center">
+                <!-- Texte d’introduction -->
+                <div class="col-md-6 text-white">
+                    <h6 class="text-uppercase fw-bold">Prise de Rendez-vous</h6>
+                    <h1 class="mb-4">Consultation avec un Expert en Surveillance Financière</h1>
+                    <p class="mb-4">Bénéficiez d’un accompagnement personnalisé pour la mise en place de solutions de monitoring, détection d’anomalies et alertes sur vos flux financiers.</p>
+                    <p class="mb-4">Prenez rendez-vous pour discuter de vos besoins en analyse de données temps réel et obtenir des conseils adaptés à votre infrastructure.</p>
+                    <a class="btn btn-outline-light py-3 px-5 mt-2" href="#contact-form">Contactez-nous</a>
+                </div>
+
+                <!-- Formulaire de prise de rendez-vous -->
+                <div class="col-md-6">
+                    <h1 class="text-white mb-4">Réservez votre consultation</h1>
+                    <form id="contact-form">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control bg-transparent text-white" id="name" placeholder="Votre nom" required>
+                                    <label for="name">Votre nom</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="email" class="form-control bg-transparent text-white" id="email" placeholder="Votre email" required>
+                                    <label for="email">Votre email</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating date" id="date3" data-target-input="nearest">
+                                    <input type="datetime-local" class="form-control bg-transparent text-white" id="datetime" placeholder="Date & Heure" required>
+                                    <label for="datetime">Date & Heure</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <select class="form-select bg-transparent text-white" id="service" required>
+                                        <option selected disabled>Choisissez un service</option>
+                                        <option value="data-ingestion">Collecte de données temps réel</option>
+                                        <option value="anomaly-detection">Détection d’anomalies & Alertes</option>
+                                        <option value="reporting">Reporting & Visualisation</option>
+                                    </select>
+                                    <label for="service">Service</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <textarea class="form-control bg-transparent text-white" placeholder="Détaillez vos besoins ou questions spécifiques" id="message" style="height: 100px"></textarea>
+                                    <label for="message">Message (optionnel)</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button class="btn btn-outline-light w-100 py-3" type="submit">Envoyer</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Contactez-Nous / Prise de Rendez-vous End -->
+
+   <!-- Footer Start -->
+<div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container py-5">
+        <div class="row g-5">
+            <!-- À propos du projet -->
+            <div class="col-lg-3 col-md-6">
+                <h4 class="text-white mb-3">FinanceGuard</h4>
+                <a class="btn btn-link" href="#">À propos de nous</a>
+                <a class="btn btn-link" href="#">Fonctionnalités</a>
+                <a class="btn btn-link" href="#">Documentation</a>
+                <a class="btn btn-link" href="#">Mentions légales</a>
+                <a class="btn btn-link" href="#">Politique de confidentialité</a>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-lg-3 col-md-6">
+                <h4 class="text-white mb-3">Contact</h4>
+                <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Rabat, Maroc</p>
+                <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+212 6 12 34 56 78</p>
+                <p class="mb-2"><i class="fa fa-envelope me-3"></i>contact@financeguard.com</p>
+                <div class="d-flex pt-2">
+                    <a class="btn btn-outline-light btn-social" href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a class="btn btn-outline-light btn-social" href="#"><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-outline-light btn-social" href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <!-- Services -->
+            <div class="col-lg-3 col-md-6">
+                <h4 class="text-white mb-3">Nos Expertises</h4>
+                <ul class="list-unstyled">
+                    <li><a class="btn btn-link" href="#">Surveillance des flux financiers</a></li>
+                    <li><a class="btn btn-link" href="#">Détection d’anomalies en temps réel</a></li>
+                    <li><a class="btn btn-link" href="#">Alertes multi-canaux</a></li>
+                    <li><a class="btn btn-link" href="#">Reporting & visualisation</a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="col-lg-3 col-md-6">
+                <h4 class="text-white mb-3">Newsletter</h4>
+                <p>Recevez les dernières actualités et alertes sur la finance directement dans votre boîte mail.</p>
+                <div class="position-relative mx-auto" style="max-width: 400px;">
+                    <input class="form-control border-primary w-100 py-3 ps-4 pe-5" type="email" placeholder="Votre adresse email">
+                    <button type="button" class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">S'inscrire</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="container">
+        <div class="copyright">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a class="border-bottom" href="#">FinanceGuard</a>, Tous droits réservés.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="footer-menu">
+                        <a href="#">Accueil</a>
+                        <a href="#">Cookies</a>
+                        <a href="#">Aide</a>
+                        <a href="#">FAQ</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

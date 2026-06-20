@@ -1,0 +1,76 @@
+<section id="api" style="padding: 60px 20px; background: linear-gradient(to right, #f0f4f7, #ffffff);">
+  <div style="max-width: 960px; margin: auto;">
+    <h2 style="text-align: center; color: #1a237e; font-size: 2.5em;">📡 API de Surveillance Financière</h2>
+    <p style="text-align: center; color: #37474f; font-size: 1.1em;">
+      Le coeur de notre application est propulsé par <strong>FastAPI</strong>, un framework rapide, moderne et intuitif pour la construction d’APIs performantes.
+    </p>
+
+    <div style="margin-top: 50px;">
+      <h3 style="color: #1a237e; font-size: 1.8em;">🔍 Points d’entrée principaux</h3>
+      <p style="color: #455a64; font-size: 1em;">Ci-dessous les différentes routes exposées par notre backend :</p>
+
+      <table style="width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 1em;">
+        <thead>
+          <tr style="background-color: #1e88e5; color: white;">
+            <th style="padding: 12px; text-align: left;">Méthode</th>
+            <th style="padding: 12px; text-align: left;">Endpoint</th>
+            <th style="padding: 12px; text-align: left;">Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background-color: #e3f2fd;">
+            <td style="padding: 10px;">POST</td>
+            <td style="padding: 10px;">/signup</td>
+            <td style="padding: 10px;">Permet à un nouvel utilisateur de s’inscrire</td>
+          </tr>
+          <tr>
+            <td style="padding: 10px;">POST</td>
+            <td style="padding: 10px;">/signin</td>
+            <td style="padding: 10px;">Permet à un utilisateur de se connecter</td>
+          </tr>
+          <tr style="background-color: #e3f2fd;">
+            <td style="padding: 10px;">GET</td>
+            <td style="padding: 10px;">/welcome</td>
+            <td style="padding: 10px;">Page d’accueil après authentification réussie</td>
+          </tr>
+          <tr>
+            <td style="padding: 10px;">GET</td>
+            <td style="padding: 10px;">/logout</td>
+            <td style="padding: 10px;">Déconnecte l’utilisateur en cours</td>
+          </tr>
+          <tr style="background-color: #e3f2fd;">
+            <td style="padding: 10px;">GET</td>
+            <td style="padding: 10px;">/docs</td>
+            <td style="padding: 10px;">Interface Swagger pour tester les endpoints</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div style="margin-top: 30px; text-align: center;">
+        <a href="/docs" target="_blank" style="padding: 12px 24px; background-color: #43a047; color: white; font-weight: bold; text-decoration: none; border-radius: 6px; font-size: 1.1em;">🔗 Accéder à Swagger UI</a>
+      </div>
+    </div>
+
+    <div style="margin-top: 60px;">
+      <h3 style="color: #1a237e; font-size: 1.8em;">🎯 Pourquoi avoir choisi FastAPI ?</h3>
+      <ul style="color: #37474f; font-size: 1em; line-height: 1.6em; padding-left: 20px;">
+        <li><strong>🚀 Rapide :</strong> basé sur Starlette et Pydantic, FastAPI est conçu pour les performances</li>
+        <li><strong>📖 Documentation intégrée :</strong> Swagger UI est générée automatiquement</li>
+        <li><strong>✅ Validation :</strong> toutes les entrées utilisateur sont vérifiées avec Pydantic</li>
+        <li><strong>🧩 Idéal pour les microservices :</strong> parfait pour des architectures modulaires</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="background-color: #f1f8e9; padding: 60px 20px;">
+  <div style="max-width: 960px; margin: auto;">
+    <h2 style="text-align: center; color: #33691e; font-size: 2.2em;">📊 Fonctionnement de l'API FastAPI</h2>
+    <p style="text-align: center; color: #558b2f; font-size: 1.1em;">
+      Ci-dessous une illustration simplifiée du traitement d’une requête utilisateur dans notre système.
+    </p>
+    <div style="text-align: center; margin-top: 30px;">
+      <img src="img/shema.png" alt="Flux API" style="width: 100%; max-width: 800px; border-radius: 8px; box-shadow: 0px 4px 10px rgba(0,0,0,0.1);">
+    </div>
+  </div>
+</section>
